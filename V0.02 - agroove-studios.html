@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGROOVE Studios — Reformer Pilates, Chorley</title>
+<meta name="description" content="AGROOVE Studios — reformer Pilates set to music in Chorley. Light. Music. Movement. Flow.">
+<!--
+  AGROOVE Studios — speculative homepage concept.
+  Single self-contained file. Imagery hotlinked from Pexels & Unsplash (free licence)
+  and unified to the brand with a monochrome treatment. Genuine business details
+  (classes, prices, address, email) sourced from agroovestudios.com. No invented
+  testimonials, prices or credentials. Social links are placeholders.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600;1,9..144,900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b0b0c;
+    --ink-2:#141417;
+    --ink-3:#1d1d21;
+    --paper:#f4f2ec;
+    --paper-2:#eae7df;
+    --white:#ffffff;
+    --silver:#b7b5bb;
+    --silver-soft:#d9d7dd;
+    --line:#d7d3c9;
+    --line-dk:rgba(255,255,255,.13);
+    --muted:#6c6a66;
+    --muted-dk:rgba(255,255,255,.62);
+    --maxw:1320px;
+    --gut:clamp(20px,5vw,72px);
+    --sans:'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+
+  /* Branded placeholder — shows if a photo is slow or unavailable, so nothing ever looks broken */
+  .ph{background:radial-gradient(120% 90% at 72% 22%,rgba(255,255,255,.09),transparent 55%),linear-gradient(135deg,#17171a 0%,#0c0c0e 100%)}
+  .ph::after{content:"\2726";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:rgba(255,255,255,.13);z-index:0;pointer-events:none}
+  .ph > img{position:relative;z-index:1}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+
+  /* ---------- Shared type ---------- */
+  .eyebrow{
+    font-family:var(--sans);
+    font-size:.72rem;
+    font-weight:700;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    display:inline-flex;
+    align-items:center;
+    gap:.8em;
+    color:var(--muted);
+  }
+  .eyebrow .idx{color:var(--ink);font-variant-numeric:tabular-nums}
+  .eyebrow::before{content:"";width:34px;height:1px;background:currentColor;opacity:.5}
+  section.dark .eyebrow{color:var(--muted-dk)}
+  section.dark .eyebrow .idx{color:#fff}
+
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.02;letter-spacing:-.01em}
+  .display-i{font-style:italic;font-weight:900}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    font-family:var(--sans);
+    font-size:.82rem;
+    font-weight:700;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    padding:1.05em 1.9em;
+    display:inline-flex;align-items:center;gap:.7em;
+    border:1px solid var(--ink);
+    background:var(--ink);color:#fff;
+    cursor:pointer;
+    transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease;
+  }
+  .btn:hover{background:transparent;color:var(--ink);transform:translateY(-2px)}
+  .btn .arw{transition:transform .25s ease}
+  .btn:hover .arw{transform:translateX(4px)}
+  .btn-ghost{background:transparent;color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .btn-light{background:#fff;color:var(--ink);border-color:#fff}
+  .btn-light:hover{background:transparent;color:#fff;border-color:#fff}
+  .btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-outline-light:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+  /* ---------- Header ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:60;
+    transition:background .3s ease,box-shadow .3s ease,border-color .3s ease;
+    border-bottom:1px solid transparent;
+  }
+  header .bar{
+    max-width:var(--maxw);margin:0 auto;
+    padding:1.4rem var(--gut);
+    display:flex;align-items:center;justify-content:space-between;gap:2rem;
+    transition:padding .3s ease;
+  }
+  header.scrolled{background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-bottom-color:var(--line-dk)}
+  header.scrolled .bar{padding-top:1rem;padding-bottom:1rem}
+
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand .mark{
+    font-family:var(--sans);font-weight:800;font-size:1.5rem;
+    letter-spacing:-.02em;color:#fff;
+  }
+  .brand .sub{
+    font-size:.56rem;font-weight:600;letter-spacing:.42em;
+    text-transform:uppercase;color:var(--silver);margin-top:.45em;padding-left:.1em;
+  }
+  /* hero is dark, so header text defaults to light */
+  nav.main{display:flex;align-items:center;gap:2.1rem}
+  nav.main a{
+    font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    color:rgba(255,255,255,.82);position:relative;padding:.3em 0;transition:color .2s ease;
+  }
+  nav.main a::after{content:"";position:absolute;left:0;bottom:-2px;height:1px;width:0;background:#fff;transition:width .28s ease}
+  nav.main a:hover{color:#fff}
+  nav.main a:hover::after{width:100%}
+  .header-cta{display:flex;align-items:center;gap:1.2rem}
+  .header-cta .btn{padding:.85em 1.5em}
+
+  .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:6px;z-index:70}
+  .burger span{width:26px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease}
+  .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* mobile drawer */
+  .drawer{
+    position:fixed;inset:0;z-index:65;background:var(--ink);
+    display:flex;flex-direction:column;justify-content:center;gap:.2rem;
+    padding:0 var(--gut);
+    transform:translateY(-100%);transition:transform .45s cubic-bezier(.76,0,.24,1);
+  }
+  .drawer.open{transform:translateY(0)}
+  .drawer a{
+    font-family:var(--serif);font-style:italic;font-weight:600;
+    font-size:2.4rem;color:#fff;padding:.35em 0;border-bottom:1px solid var(--line-dk);
+  }
+  .drawer .d-cta{margin-top:2rem}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;min-height:100svh;display:flex;align-items:flex-end;
+    background:var(--ink);color:#fff;overflow:hidden;
+    padding-bottom:clamp(48px,7vh,96px);padding-top:160px;
+  }
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media img{
+    width:100%;height:100%;object-fit:cover;object-position:center 35%;
+    filter:grayscale(1) contrast(1.08) brightness(.52);
+    opacity:.55;
+  }
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(120% 90% at 72% 18%,rgba(255,255,255,.14),transparent 46%),
+      linear-gradient(180deg,rgba(11,11,12,.55) 0%,rgba(11,11,12,.35) 40%,rgba(11,11,12,.92) 100%);
+  }
+  /* subtle disco shimmer, few points, very restrained */
+  .sparkles{position:absolute;inset:0;z-index:1;pointer-events:none}
+  .sparkles i{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;opacity:.0;box-shadow:0 0 6px 1px rgba(255,255,255,.6)}
+  .hero-inner{position:relative;z-index:2;width:100%}
+  .hero-top{
+    position:absolute;top:0;left:0;right:0;
+    display:flex;justify-content:space-between;align-items:center;
+    font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted-dk);border-top:1px solid var(--line-dk);padding-top:1.1rem;
+  }
+  .hero h1{
+    font-size:clamp(2.9rem,8.5vw,8.2rem);
+    font-style:italic;font-weight:900;letter-spacing:-.02em;line-height:.94;
+    max-width:14ch;margin-top:clamp(1.4rem,3.5vh,2.8rem);margin-bottom:.35em;
+  }
+  .hero h1 .ln{display:block;overflow:hidden}
+  .hero .lede{
+    font-size:clamp(1rem,1.55vw,1.28rem);
+    max-width:46ch;color:rgba(255,255,255,.82);font-weight:400;margin-bottom:2.3em;line-height:1.55;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+  .scroll-cue{
+    margin-top:3.2rem;display:inline-flex;align-items:center;gap:.8em;
+    font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-dk);
+  }
+  .scroll-cue .ln{width:52px;height:1px;background:rgba(255,255,255,.4);position:relative;overflow:hidden}
+  .scroll-cue .ln::after{content:"";position:absolute;left:-30%;top:0;height:100%;width:30%;background:#fff;animation:slide 2.4s infinite}
+  @keyframes slide{0%{left:-30%}60%,100%{left:120%}}
+
+  /* ---------- Intro / About ---------- */
+  .intro{background:var(--paper);padding:clamp(80px,11vh,150px) 0}
+  .intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,96px);align-items:center}
+  .intro-copy .eyebrow{margin-bottom:2rem}
+  .pullquote{
+    font-family:var(--serif);font-size:clamp(1.8rem,3.3vw,3rem);line-height:1.08;
+    font-weight:600;letter-spacing:-.015em;margin-bottom:1.5em;
+  }
+  .pullquote em{font-style:italic;font-weight:900}
+  .intro-copy p{color:#45433f;font-size:1.04rem;max-width:46ch;margin-bottom:1.1em}
+  .intro-copy .sign{
+    margin-top:2rem;font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--ink);
+  }
+  .intro-copy .sign small{display:block;font-family:var(--sans);font-style:normal;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:.5em;font-weight:600}
+  .intro-media{position:relative}
+  .intro-media .frame{position:relative;aspect-ratio:4/5;background:var(--ink-2);overflow:hidden}
+  .intro-media .frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+  .intro-media .tag{
+    position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;
+    padding:1em 1.4em;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
+  }
+
+  /* marquee strip */
+  .strip{background:var(--ink);color:#fff;overflow:hidden;border-top:1px solid var(--line-dk);border-bottom:1px solid var(--line-dk)}
+  .strip .track{display:flex;gap:3.5rem;padding:1.1rem 0;white-space:nowrap;animation:marq 30s linear infinite;width:max-content}
+  .strip span{font-family:var(--serif);font-style:italic;font-size:1.5rem;display:inline-flex;align-items:center;gap:3.5rem;color:rgba(255,255,255,.9)}
+  .strip span::after{content:"✦";font-style:normal;font-size:.8rem;color:var(--silver)}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  /* ---------- Classes ---------- */
+  .classes{background:var(--ink);color:#fff;padding:clamp(80px,12vh,160px) 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:clamp(40px,6vh,72px);flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(2.2rem,5vw,4.3rem);max-width:16ch}
+  .sec-head h2 em{font-style:italic;font-weight:900}
+  .sec-head .sh-copy{max-width:40ch;color:var(--muted);font-size:1.02rem}
+  .classes .sh-copy,.gallery .sh-copy,.pricing .sh-copy{color:var(--muted-dk)}
+  .class-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-dk)}
+  .class-card{padding:2.4rem 1.8rem 2.6rem;border-right:1px solid var(--line-dk);position:relative;transition:background .3s ease}
+  .class-grid .class-card:last-child{border-right:0}
+  .class-card:hover{background:var(--ink-2)}
+  .class-card .no{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--silver);margin-bottom:2.6rem}
+  .class-card h3{font-family:var(--serif);font-size:1.55rem;font-weight:600;margin-bottom:.6em;line-height:1.1}
+  .class-card p{font-size:.92rem;color:var(--muted-dk);line-height:1.6}
+  .class-feature{margin-top:clamp(40px,6vh,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1px solid var(--line-dk)}
+  .class-feature .cf-media{position:relative;min-height:340px;background:var(--ink-2);overflow:hidden}
+  .class-feature .cf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(.85)}
+  .class-feature .cf-copy{padding:clamp(32px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
+  .class-feature .cf-copy h3{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:600;margin-bottom:.6em;line-height:1.08}
+  .class-feature .cf-copy h3 em{font-style:italic;font-weight:900}
+  .class-feature .cf-copy p{color:var(--muted-dk);margin-bottom:1.6em;max-width:44ch}
+
+  /* ---------- First timers ---------- */
+  .first{background:var(--paper);padding:clamp(80px,12vh,160px) 0}
+  .first-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,96px);align-items:start}
+  .first h2{font-size:clamp(2.2rem,5vw,4.3rem);line-height:1;margin:1.2rem 0 0}
+  .first h2 em{font-style:italic;font-weight:900}
+  .first-lead{font-size:1.1rem;color:#45433f;margin-top:1.5rem;max-width:34ch}
+  .steps{counter-reset:step;border-top:1px solid var(--line)}
+  .step{display:grid;grid-template-columns:auto 1fr;gap:1.6rem;padding:1.8rem 0;border-bottom:1px solid var(--line);align-items:start}
+  .step .stepno{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--ink);min-width:2.4ch}
+  .step h3{font-family:var(--sans);font-size:1.05rem;font-weight:700;letter-spacing:.01em;margin-bottom:.3em}
+  .step p{font-size:.95rem;color:var(--muted)}
+  .first-note{
+    margin-top:2rem;padding:1.6rem 1.8rem;background:var(--ink);color:#fff;
+    display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;justify-content:space-between;
+  }
+  .first-note p{font-family:var(--serif);font-style:italic;font-size:1.25rem}
+  .first-price{display:flex;align-items:baseline;gap:.5rem}
+  .first-price .amt{font-family:var(--serif);font-weight:900;font-style:italic;font-size:2.4rem}
+  .first-price .lbl{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-dk);font-weight:600}
+
+  /* ---------- Gallery ---------- */
+  .gallery{background:var(--ink);color:#fff;padding:clamp(80px,12vh,160px) 0}
+  .gal-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:1fr;gap:14px;margin-top:clamp(36px,5vh,60px)}
+  .gal{position:relative;overflow:hidden;background:var(--ink-2)}
+  .gal img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s ease}
+  .gal:hover img{transform:scale(1.045);filter:grayscale(1) contrast(1.12) brightness(1.03)}
+  .gal.g1{grid-column:span 7;aspect-ratio:16/11}
+  .gal.g2{grid-column:span 5;aspect-ratio:16/11}
+  .gal.g3{grid-column:span 4;aspect-ratio:1/1}
+  .gal.g4{grid-column:span 4;aspect-ratio:1/1}
+  .gal.g5{grid-column:span 4;aspect-ratio:1/1}
+
+  /* ---------- Timetable ---------- */
+  .timetable{background:var(--paper);padding:clamp(80px,12vh,160px) 0}
+  .tt-grid{display:grid;grid-template-columns:repeat(7,1fr);border:1px solid var(--line);border-right:0;margin-top:clamp(36px,5vh,56px)}
+  .tt-day{border-right:1px solid var(--line);min-height:230px;display:flex;flex-direction:column;transition:background .25s ease}
+  .tt-day:hover{background:var(--paper-2)}
+  .tt-day .dh{padding:1.1rem 1rem;border-bottom:1px solid var(--line);text-align:center}
+  .tt-day .dh .d{font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase}
+  .tt-day .dh .full{font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.3em}
+  .tt-body{padding:1rem .9rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+  .slot{border:1px solid var(--line);padding:.7rem .7rem;background:#fff}
+  .slot .t{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+  .slot .n{font-family:var(--serif);font-style:italic;font-size:1rem;margin-top:.15em}
+  .slot.theme{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .slot.theme .tag{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--silver);display:block;margin-top:.3em;font-weight:600}
+  .tt-note{margin-top:1.6rem;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+  .tt-note p{font-size:.92rem;color:var(--muted);max-width:52ch}
+
+  /* ---------- Pricing ---------- */
+  .pricing{background:var(--ink-2);color:#fff;padding:clamp(80px,12vh,160px) 0}
+  .price-block{margin-top:clamp(36px,5vh,56px)}
+  .price-label{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--silver);font-weight:700;padding-bottom:1rem;border-bottom:1px solid var(--line-dk);margin-bottom:0}
+  .price-row{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid var(--line-dk)}
+  .price-row.two{grid-template-columns:repeat(2,1fr)}
+  .price-item{padding:2rem 1.8rem;border-right:1px solid var(--line-dk);position:relative;transition:background .25s ease}
+  .price-row .price-item:last-child{border-right:0}
+  .price-item:hover{background:var(--ink-3)}
+  .price-item .pname{font-family:var(--serif);font-style:italic;font-size:1.5rem;margin-bottom:.2em}
+  .price-item .pmeta{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dk);font-weight:600}
+  .price-item .pamt{font-family:var(--serif);font-weight:900;font-style:italic;font-size:2.6rem;margin-top:.5rem}
+  .price-item .pamt small{font-family:var(--sans);font-style:normal;font-weight:600;font-size:.7rem;letter-spacing:.14em;color:var(--muted-dk);margin-left:.4em}
+  .price-item.feature{background:#fff;color:var(--ink)}
+  .price-item.feature:hover{background:#fff}
+  .price-item.feature .pmeta,.price-item.feature .pamt small{color:var(--muted)}
+  .price-item .flag{position:absolute;top:1.4rem;right:1.4rem;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;background:var(--ink);color:#fff;padding:.35em .7em}
+  .perks{margin-top:3rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-dk);border:1px solid var(--line-dk)}
+  .perk{background:var(--ink-2);padding:1.6rem 1.4rem}
+  .perk .pk-i{font-family:var(--serif);font-style:italic;color:var(--silver);font-size:1.1rem;margin-bottom:.6rem}
+  .perk p{font-size:.9rem;color:rgba(255,255,255,.82)}
+  .price-foot{margin-top:2.6rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--paper);padding:clamp(80px,12vh,160px) 0}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,88px);align-items:start}
+  .contact h2{font-size:clamp(2.4rem,5.5vw,5rem);line-height:.98;margin-top:1.4rem}
+  .contact h2 em{font-style:italic;font-weight:900}
+  .c-lead{margin-top:1.4rem;font-size:1.08rem;color:#45433f;max-width:40ch}
+  .c-cta{margin-top:2.2rem;display:flex;gap:1rem;flex-wrap:wrap}
+  .c-details{border-top:1px solid var(--line)}
+  .c-item{padding:1.5rem 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:baseline}
+  .c-item .k{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700;min-width:8ch}
+  .c-item .v{font-size:1.05rem}
+  .c-item .v .big{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.2}
+  .c-item a.v:hover,.c-item .v a:hover{text-decoration:underline}
+  .socials{display:flex;gap:.7rem;margin-top:.2rem}
+  .socials a{
+    width:44px;height:44px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+    transition:background .25s ease,color .25s ease,border-color .25s ease;color:var(--ink);
+  }
+  .socials a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .socials svg{width:18px;height:18px}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:#fff;padding:clamp(56px,8vh,96px) 0 2.4rem}
+  .foot-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap;padding-bottom:3rem;border-bottom:1px solid var(--line-dk)}
+  .foot-brand .mark{font-family:var(--sans);font-weight:800;font-size:2.4rem;letter-spacing:-.02em}
+  .foot-brand .sub{font-size:.6rem;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--silver);margin-top:.5em}
+  .foot-tag{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,2.6vw,2.2rem);max-width:16ch;color:rgba(255,255,255,.92)}
+  .foot-nav{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2.4rem}
+  .foot-nav a{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);font-weight:600}
+  .foot-nav a:hover{color:#fff}
+  .foot-base{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:2.2rem;flex-wrap:wrap;font-size:.72rem;letter-spacing:.08em;color:var(--muted-dk)}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:1080px){
+    .class-grid{grid-template-columns:repeat(2,1fr)}
+    .class-grid .class-card{border-bottom:1px solid var(--line-dk)}
+    .class-grid .class-card:nth-child(2){border-right:0}
+    .perks{grid-template-columns:repeat(2,1fr)}
+  }
+  @media(max-width:900px){
+    nav.main,.header-cta .btn{display:none}
+    .burger{display:flex}
+    .intro-grid,.first-grid,.contact-grid,.class-feature{grid-template-columns:1fr}
+    .intro-media{order:-1}
+    .class-feature .cf-media{min-height:280px}
+    .tt-grid{grid-template-columns:1fr;border-right:1px solid var(--line)}
+    .tt-day{min-height:0;border-bottom:1px solid var(--line)}
+    .tt-day .dh{display:flex;justify-content:space-between;align-items:center;text-align:left}
+    .tt-day .dh .full{margin-top:0}
+    .tt-body{flex-direction:row;flex-wrap:wrap}
+    .slot{flex:1;min-width:150px}
+    .price-row,.price-row.two{grid-template-columns:1fr}
+    .price-item{border-right:0;border-bottom:1px solid var(--line-dk)}
+    .gal.g1,.gal.g2{grid-column:span 12;aspect-ratio:16/10}
+    .gal.g3,.gal.g4,.gal.g5{grid-column:span 4}
+  }
+  @media(max-width:640px){
+    .perks{grid-template-columns:1fr}
+    .gal.g3,.gal.g4,.gal.g5{grid-column:span 12;aspect-ratio:4/3}
+    .first-note{flex-direction:column;align-items:flex-start}
+    .sec-head{flex-direction:column;align-items:flex-start}
+    .hero{padding-top:130px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header id="header">
+  <div class="bar">
+    <a href="#top" class="brand" aria-label="Agroove Studios home">
+      <span class="mark">agroove</span>
+      <span class="sub">Reformer &amp; Fitness</span>
+    </a>
+    <nav class="main" aria-label="Primary">
+      <a href="#studio">Studio</a>
+      <a href="#classes">Classes</a>
+      <a href="#first">First Timers</a>
+      <a href="#timetable">Timetable</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn btn-light">Book now</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Mobile drawer ===== -->
+<div class="drawer" id="drawer">
+  <a href="#studio">Studio</a>
+  <a href="#classes">Classes</a>
+  <a href="#first">First Timers</a>
+  <a href="#timetable">Timetable</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#contact">Contact</a>
+  <a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn btn-light d-cta">Book a class</a>
+</div>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img data-img="hero" alt="Reformer Pilates class in a studio" loading="eager">
+  </div>
+  <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+  <div class="hero-inner wrap">
+    <div class="hero-top">
+      <span>Reformer Studio</span>
+      <span>Chorley &middot; Lancashire</span>
+    </div>
+    <h1>Light. Music. Movement. Flow.</h1>
+    <p class="lede">Reformer Pilates, reimagined as a performance. Movement, music, energy and atmosphere &mdash; that&rsquo;s what Agroove is all about.</p>
+    <div class="hero-cta">
+      <a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn btn-light">Book a class <span class="arw">&rarr;</span></a>
+      <a href="#timetable" class="btn btn-outline-light">View timetable</a>
+    </div>
+    <div class="scroll-cue"><span class="ln"></span> Scroll to explore</div>
+  </div>
+</section>
+
+<!-- ===== Intro / About ===== -->
+<section class="intro" id="studio">
+  <div class="wrap intro-grid">
+    <div class="intro-copy reveal">
+      <span class="eyebrow"><span class="idx">01</span> Welcome to Agroove</span>
+      <p class="pullquote">A studio built where <em>performance</em> meets reformer &mdash; movement set to music, in a room with real atmosphere.</p>
+      <p>Agroove was founded by Alex, who grew up dancing and spent years building a professional career in performance before moving into fitness full-time. That world didn&rsquo;t get left behind &mdash; it became the whole idea.</p>
+      <p>The result is reformer Pilates that feels less like a gym and more like a night out: lights low, music up, and a room full of people finding their groove. Whether it&rsquo;s your first class or your fiftieth, you&rsquo;re welcome exactly as you are.</p>
+      <div class="sign">Alex<small>Founder &middot; Agroove Studios</small></div>
+    </div>
+    <div class="intro-media reveal">
+      <div class="frame ph">
+        <img data-img="studio" alt="Inside the Agroove reformer studio" loading="lazy">
+        <span class="tag">The Studio &middot; Chorley</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Marquee strip ===== -->
+<div class="strip" aria-hidden="true">
+  <div class="track">
+    <span>Reformer</span><span>Music</span><span>Energy</span><span>Atmosphere</span><span>Themed Classes</span><span>Live DJ Socials</span>
+    <span>Reformer</span><span>Music</span><span>Energy</span><span>Atmosphere</span><span>Themed Classes</span><span>Live DJ Socials</span>
+  </div>
+</div>
+
+<!-- ===== Classes ===== -->
+<section class="classes" id="classes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Reformer, <em>with</em> rhythm.</h2>
+      <p class="sh-copy">Every class is reformer-based and set to music. Expect a full-body workout with the energy of a performance &mdash; and a welcome that makes sense whatever your level.</p>
+    </div>
+    <div class="class-grid reveal">
+      <div class="class-card">
+        <div class="no">01</div>
+        <h3>Reformer, set to music</h3>
+        <p>Low-impact, full-body work on the reformer, choreographed to a soundtrack that keeps you moving.</p>
+      </div>
+      <div class="class-card">
+        <div class="no">02</div>
+        <h3>Themed sessions</h3>
+        <p>Tuesday evenings and Thursday mornings run as themed classes &mdash; a different feel to keep things fresh.</p>
+      </div>
+      <div class="class-card">
+        <div class="no">03</div>
+        <h3>Live DJ socials</h3>
+        <p>Members get quarterly live DJ classes and socials &mdash; the studio at its loudest and most fun.</p>
+      </div>
+      <div class="class-card">
+        <div class="no">04</div>
+        <h3>All levels welcome</h3>
+        <p>New to reformer or coming back to movement? Every class is built to meet you where you are.</p>
+      </div>
+    </div>
+
+    <div class="class-feature reveal">
+      <div class="cf-media ph">
+        <img data-img="class" alt="A reformer Pilates class in progress" loading="lazy">
+      </div>
+      <div class="cf-copy">
+        <h3>What to <em>expect</em></h3>
+        <p>Turn up, step onto the reformer and let the music do the rest. Our instructors guide every movement, so you can focus on flowing through the class rather than figuring it out.</p>
+        <p>No experience needed, and no question is too crazy &mdash; just ask and we&rsquo;ll look after the rest.</p>
+        <div><a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn btn-light">Find a class <span class="arw">&rarr;</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== First timers ===== -->
+<section class="first" id="first">
+  <div class="wrap first-grid">
+    <div class="reveal">
+      <span class="eyebrow"><span class="idx">02</span> New here?</span>
+      <h2>Your first <em>groove</em>.</h2>
+      <p class="first-lead">The single class is the perfect way in &mdash; a one-off treat, or a feel-good reset. No membership, no commitment.</p>
+    </div>
+    <div class="reveal">
+      <div class="steps">
+        <div class="step">
+          <div class="stepno">01</div>
+          <div>
+            <h3>Pick a class that fits</h3>
+            <p>Browse the weekly timetable and choose a session that suits your schedule.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="stepno">02</div>
+          <div>
+            <h3>Book online</h3>
+            <p>Reserve your spot through the booking schedule in a couple of taps.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="stepno">03</div>
+          <div>
+            <h3>Turn up and flow</h3>
+            <p>Come as you are, step on the reformer, and find your groove. We&rsquo;ll guide you the whole way.</p>
+          </div>
+        </div>
+      </div>
+      <div class="first-note">
+        <div>
+          <p>&ldquo;One Hit Wonder&rdquo; &mdash; a single class.</p>
+          <div class="first-price"><span class="amt">&pound;17</span><span class="lbl">1 class &middot; no commitment</span></div>
+        </div>
+        <a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn btn-light">Book your first class</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Inside the <em>studio</em>.</h2>
+      <p class="sh-copy">Lights, reformers and a room made for moving.</p>
+    </div>
+    <div class="gal-grid reveal">
+      <div class="gal g1 ph"><img data-img="gal1" alt="Reformer class" loading="lazy"></div>
+      <div class="gal g2 ph"><img data-img="gal2" alt="Reformer machine detail" loading="lazy"></div>
+      <div class="gal g3 ph"><img data-img="gal3" alt="Reformer Pilates" loading="lazy"></div>
+      <div class="gal g4 ph"><img data-img="gal4" alt="Group reformer class" loading="lazy"></div>
+      <div class="gal g5 ph"><img data-img="gal5" alt="Studio session" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Timetable ===== -->
+<section class="timetable" id="timetable">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Weekly <em>timetable</em>.</h2>
+      <p class="sh-copy">Classes run across the week, mornings and evenings. Live times and spaces are confirmed on the booking schedule.</p>
+    </div>
+    <div class="tt-grid reveal">
+      <div class="tt-day">
+        <div class="dh"><span class="d">Mon</span><span class="full">Monday</span></div>
+        <div class="tt-body"><div class="slot"><span class="t">Morning</span><span class="n">Reformer</span></div></div>
+      </div>
+      <div class="tt-day">
+        <div class="dh"><span class="d">Tue</span><span class="full">Tuesday</span></div>
+        <div class="tt-body"><div class="slot theme"><span class="t">Evening</span><span class="n">Reformer</span><span class="tag">Themed</span></div></div>
+      </div>
+      <div class="tt-day">
+        <div class="dh"><span class="d">Wed</span><span class="full">Wednesday</span></div>
+        <div class="tt-body">
+          <div class="slot"><span class="t">Morning</span><span class="n">Reformer</span></div>
+          <div class="slot"><span class="t">Evening</span><span class="n">Reformer</span></div>
+        </div>
+      </div>
+      <div class="tt-day">
+        <div class="dh"><span class="d">Thu</span><span class="full">Thursday</span></div>
+        <div class="tt-body"><div class="slot theme"><span class="t">Morning</span><span class="n">Reformer</span><span class="tag">Themed</span></div></div>
+      </div>
+      <div class="tt-day">
+        <div class="dh"><span class="d">Fri</span><span class="full">Friday</span></div>
+        <div class="tt-body"><div class="slot"><span class="t">Morning</span><span class="n">Reformer</span></div></div>
+      </div>
+      <div class="tt-day">
+        <div class="dh"><span class="d">Sat</span><span class="full">Saturday</span></div>
+        <div class="tt-body"><div class="slot"><span class="t">Morning</span><span class="n">Reformer</span></div></div>
+      </div>
+      <div class="tt-day">
+        <div class="dh"><span class="d">Sun</span><span class="full">Sunday</span></div>
+        <div class="tt-body"><div class="slot"><span class="t">Morning</span><span class="n">Reformer</span></div></div>
+      </div>
+    </div>
+    <div class="tt-note reveal">
+      <p>Book a class that fits your schedule and let&rsquo;s groove. Spaces are limited and classes do fill up.</p>
+      <a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn">See live schedule <span class="arw">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Pricing ===== -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Classes &amp; <em>memberships</em>.</h2>
+      <p class="sh-copy">Drop in for one, buy a pack, or join on a monthly membership. Credits are added each month on memberships.</p>
+    </div>
+
+    <div class="price-block reveal">
+      <div class="price-label">Single class &amp; packages &mdash; no ongoing commitment</div>
+      <div class="price-row">
+        <div class="price-item">
+          <div class="pname">One Hit Wonder</div>
+          <div class="pmeta">1 class</div>
+          <div class="pamt">&pound;17</div>
+        </div>
+        <div class="price-item">
+          <div class="pname">Feature Stage</div>
+          <div class="pmeta">4 classes</div>
+          <div class="pamt">&pound;60</div>
+        </div>
+        <div class="price-item">
+          <div class="pname">Centre Stage</div>
+          <div class="pmeta">8 classes</div>
+          <div class="pamt">&pound;112</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="price-block reveal">
+      <div class="price-label">Memberships &mdash; credits added monthly</div>
+      <div class="price-row">
+        <div class="price-item">
+          <div class="pname">Studio Sessions</div>
+          <div class="pmeta">4 classes / month</div>
+          <div class="pamt">&pound;58 <small>/ mo</small></div>
+        </div>
+        <div class="price-item">
+          <div class="pname">Main Stage</div>
+          <div class="pmeta">8 sessions / month</div>
+          <div class="pamt">&pound;112 <small>/ mo</small></div>
+        </div>
+        <div class="price-item feature">
+          <span class="flag">Best value</span>
+          <div class="pname">Headliner</div>
+          <div class="pmeta">Unlimited sessions</div>
+          <div class="pamt">&pound;150 <small>/ mo</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="perks reveal">
+      <div class="perk"><div class="pk-i">✦</div><p>Quarterly live DJ classes &amp; member socials</p></div>
+      <div class="perk"><div class="pk-i">✦</div><p>Milestone rewards as you clock up classes</p></div>
+      <div class="perk"><div class="pk-i">✦</div><p>Discounted private group sessions for you &amp; friends</p></div>
+      <div class="perk"><div class="pk-i">✦</div><p>A birthday class credit, on us</p></div>
+    </div>
+
+    <div class="price-foot reveal">
+      <a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn btn-light">Choose your plan <span class="arw">&rarr;</span></a>
+      <span style="font-size:.82rem;color:var(--muted-dk);letter-spacing:.04em">Member perks apply to monthly memberships.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow"><span class="idx">03</span> Visit the studio</span>
+      <h2>Come and <em>groove</em>.</h2>
+      <p class="c-lead">You&rsquo;ll find us at Vyking Business Park in Chorley. Questions before you book? Drop us a line &mdash; no question is too crazy.</p>
+      <div class="c-cta">
+        <a href="https://www.agroovestudios.com/#/events" target="_blank" rel="noopener" class="btn">Book a class <span class="arw">&rarr;</span></a>
+        <a href="mailto:agroovestudio@gmail.com" class="btn btn-ghost">Email us</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="c-details">
+        <div class="c-item">
+          <span class="k">Studio</span>
+          <span class="v"><span class="big">Unit 7, Vyking Business Park</span><br>Standish Street, Chorley, PR7 3AH</span>
+        </div>
+        <div class="c-item">
+          <span class="k">Email</span>
+          <span class="v"><a href="mailto:agroovestudio@gmail.com">agroovestudio@gmail.com</a></span>
+        </div>
+        <div class="c-item">
+          <span class="k">Directions</span>
+          <span class="v"><a href="https://www.google.com/maps/search/?api=1&query=Unit+7+Vyking+Business+Park+Standish+Street+Chorley+PR7+3AH" target="_blank" rel="noopener">Open in Google Maps &rarr;</a></span>
+        </div>
+        <div class="c-item">
+          <span class="k">Follow</span>
+          <span class="v socials">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 4c.4 2.5 2 4.2 4.5 4.5v3C17.7 11.4 16.2 10.8 15 10v6.5A5.5 5.5 0 1 1 9.5 11c.3 0 .7 0 1 .1v3.1a2.5 2.5 0 1 0 1.5 2.3V4z"/></svg></a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="mark">agroove</div>
+        <div class="sub">Reformer &amp; Fitness</div>
+        <div class="foot-nav">
+          <a href="#studio">Studio</a>
+          <a href="#classes">Classes</a>
+          <a href="#first">First Timers</a>
+          <a href="#timetable">Timetable</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="foot-tag">Light. Music. Movement. Flow.</div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span id="yr"></span> Agroove Studios &middot; Chorley, Lancashire</span>
+      <span>agroovestudio@gmail.com</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* =========================================================================
+     PHOTOS  —  to use AGROOVE's own photos later, just change the links below.
+     Keep each one on a single line. You can paste in any image web address,
+     OR add the photo files to an "images" folder next to this page and point
+     to them, e.g.  hero: "images/hero.jpg".
+     ========================================================================= */
+  const PHOTOS = {
+    hero:   "https://images.pexels.com/photos/8769173/pexels-photo-8769173.jpeg?auto=compress&cs=tinysrgb&w=2000", // Hero background
+    studio: "https://images.unsplash.com/photo-1717500252297-b09508db7ceb?auto=format&fit=crop&w=1200&q=80",      // About / The Studio
+    class:  "https://images.unsplash.com/photo-1747238415033-b74eec07eb59?auto=format&fit=crop&w=1400&q=80",      // "What to expect"
+    gal1:   "https://images.pexels.com/photos/8769163/pexels-photo-8769163.jpeg?auto=compress&cs=tinysrgb&w=1400", // Gallery 1 (large)
+    gal2:   "https://images.unsplash.com/photo-1747239069226-55382c570116?auto=format&fit=crop&w=1200&q=80",      // Gallery 2
+    gal3:   "https://images.pexels.com/photos/8769176/pexels-photo-8769176.jpeg?auto=compress&cs=tinysrgb&w=1000", // Gallery 3
+    gal4:   "https://images.pexels.com/photos/8769166/pexels-photo-8769166.jpeg?auto=compress&cs=tinysrgb&w=1000", // Gallery 4
+    gal5:   "https://images.pexels.com/photos/8769164/pexels-photo-8769164.jpeg?auto=compress&cs=tinysrgb&w=1000"  // Gallery 5
+  };
+  document.querySelectorAll('img[data-img]').forEach(img => {
+    const url = PHOTOS[img.dataset.img];
+    if(!url){ return; }
+    img.addEventListener('error', () => { img.style.display = 'none'; }); // keep the branded panel if a photo can't load
+    img.src = url;
+  });
+
+  // Year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Header scroll state
+  const header = document.getElementById('header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  // Mobile drawer
+  const burger = document.getElementById('burger');
+  const drawer = document.getElementById('drawer');
+  const toggle = (open) => {
+    burger.classList.toggle('open', open);
+    drawer.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  burger.addEventListener('click', () => toggle(!drawer.classList.contains('open')));
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggle(false)));
+
+  // Scroll reveal
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+
+  // Restrained disco shimmer: a few slow twinkles in the hero
+  if(!reduce){
+    const host = document.getElementById('sparkles');
+    const pts = [[14,22],[26,12],[68,16],[82,30],[90,20],[48,10],[8,40]];
+    pts.forEach((p,i) => {
+      const s = document.createElement('i');
+      s.style.left = p[0]+'%'; s.style.top = p[1]+'%';
+      s.style.animation = `tw 4.5s ease-in-out ${i*0.6}s infinite`;
+      host.appendChild(s);
+    });
+    const style = document.createElement('style');
+    style.textContent = '@keyframes tw{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:.85;transform:scale(1.15)}}';
+    document.head.appendChild(style);
+  }
+</script>
+</body>
+</html>
